@@ -1,0 +1,12 @@
+npm i -g -f @angular/cli@18
+css
+N 
+ng new exemplo1 --skip-tests
+cd exemplo1
+npm i -f
+ng s -o
+
+git config --local user.name "Alan Ryan da Silva Domingues"
+git config --local user.email "alanryan619@gmail.com"
+
+feat: Created a new project and carried out the scaffolding increment.

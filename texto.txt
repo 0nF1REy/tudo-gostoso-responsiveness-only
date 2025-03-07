@@ -5,10 +5,14 @@
 |======================================================================|
 |npm i -g -f @angular/cli@18                                           |
 |ng new exemplo1 --skip-tests                                          |                                                          
-|npm i -f (dentro do projeto)                                          |
-|ng s -o  (inicia o servidor)                                          |
-|npm i --save bootstrap (dentro do projeto)                            |
-|npm i --save bootstrap-icons (dentro do projeto)                      |
+|npm i -f                                                              |
+|ng s -o                                                               |
+|======================================================================|
+|ng g c components/header                                              |
+|ng g c pages/home                                                     |
+|======================================================================|
+|npm i --save bootstrap                                                |
+|npm i --save bootstrap-icons                                          |
 |======================================================================|
 |feat: Created a new project and carried out the scaffolding increment.|
 |======================================================================|

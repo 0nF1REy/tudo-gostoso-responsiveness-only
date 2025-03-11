@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 
 @Component({
-  selector: 'app-tg-footer',
+  selector: 'tg-footer',
   standalone: true,
   imports: [],
   templateUrl: './tg-footer.component.html',

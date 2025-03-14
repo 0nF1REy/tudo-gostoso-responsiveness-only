@@ -12,17 +12,17 @@ import { Component } from '@angular/core';
 })
 
 export class TgHeaderTopComponent {
-  readonly MENU_ITEMS_TOP: string[] =  [
-    'RECEITAS DE VERÃO',
-    'BRASIL EM FESTA',
-    'EMPREENDA NA PÁSCOA',
-    'VAI DAR PÃO',
-    'VAMOS TEMPERAR?',
-    'CHURRASCO',
-    'RECEITAS NA AIR FRYER'
+  readonly MENU_ITEMS_TOP: {icon: string, label: string}[] =  [
+    {icon: 'coconut.png', label: 'RECEITAS DE VERÃO'},
+    {icon: 'brasil.png', label: 'BRASIL EM FESTA'},
+    {icon: 'pascoa.png', label: 'EMPREENDA NA PÁSCOA'},
+    {icon: 'breads.png', label: 'VAI DAR PÃO'},
+    {icon: 'tempero.png', label: 'VAMOS TEMPERAR?'},
+    {icon: 'churrasco.png', label: 'CHURRASCO'},
+    {icon: 'air-fryer.png', label: 'RECEITAS NA AIR FRYER'}
   ];
 
-  readonly MENU_ITEM_SUB: string[] = [
+  readonly MENU_ITEMS_SUB: string[] = [
     'CANAIS ESPECIAIS',
     'NOTÍCIAS',
     'BOLOS E TORTAS',

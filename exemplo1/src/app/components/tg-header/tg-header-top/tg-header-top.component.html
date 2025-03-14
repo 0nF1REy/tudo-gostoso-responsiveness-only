@@ -1,4 +1,4 @@
-<nav class="navbar bg-body-tertiary fixed-top">
+<nav class="navbar bg-body-tertiary sticky-top">
     <div class="container-fluid">
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -11,8 +11,18 @@
         </div>
         <div class="offcanvas-body">
           <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-            <!-- *ngFor percorre MENU_ITEMS_TOP e gera dinamicamente os itens do menu. -->
+            <!-- *ngFor percorre MENU_ITEMS_TOP e gera dinamicamente os itens do menu! -->
             <li *ngFor="let item of MENU_ITEMS_TOP"
+             class="nav-item">
+              <a class="nav-link" href="#">
+                <img [src]="'assets/icons/' + item.icon">
+                 {{ item.label }}
+              </a>
+            </li>
+          </ul>
+          <hr> <!-- Linha Bacana! -->
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li *ngFor="let item of MENU_ITEMS_SUB" 
              class="nav-item">
               <a class="nav-link" href="#">
                 {{ item }}

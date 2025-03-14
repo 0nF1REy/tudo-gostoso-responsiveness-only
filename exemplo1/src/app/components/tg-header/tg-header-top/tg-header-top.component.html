@@ -25,7 +25,8 @@
             <li *ngFor="let item of MENU_ITEMS_SUB" 
              class="nav-item">
               <a class="nav-link" href="#">
-                {{ item }}
+                <img [src]="'assets/icons/' + item.icon">
+                {{ item.label }}
               </a>
             </li>
           </ul>

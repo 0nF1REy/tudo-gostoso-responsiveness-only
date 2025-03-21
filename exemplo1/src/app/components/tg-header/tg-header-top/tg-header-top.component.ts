@@ -9,6 +9,8 @@ import { Component } from '@angular/core';
   styleUrl: './tg-header-top.component.css',
 })
 export class TgHeaderTopComponent {
+  readonly PATH: string = 'assets/icons/';
+
   readonly MENU_ITEMS_TOP: { icon: string; label: string }[] = [
     { icon: 'coconut.png', label: 'RECEITAS DE VERÃO' },
     { icon: 'brasil.png', label: 'BRASIL EM FESTA' },

@@ -20,27 +20,33 @@
      </button>
       <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
         <div class="offcanvas-header">
-          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
           <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
         <div class="offcanvas-body">
-          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
             <!-- *ngFor percorre MENU_ITEMS_TOP e gera dinamicamente os itens do menu! -->
-            <li *ngFor="let item of MENU_ITEMS_TOP"
-             class="nav-item">
+            <li 
+              class="nav-item"
+              *ngFor="let item of MENU_ITEMS_TOP"
+             >
               <a class="nav-link" href="#">
-                <img [src]="'assets/icons/' + item.icon">
+                <span class="me-3">
+                  <img [src]="PATH + item.icon">
+                </span>
                  {{ item.label }}
               </a>
             </li>
           </ul>
-          <hr> <!-- Linha Bacana! -->
-          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <div class="line">
+          </div>
+          <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
             <li *ngFor="let item of MENU_ITEMS_SUB" 
              class="nav-item">
               <a class="nav-link" href="#">
-                <img [src]="'assets/icons/' + item.icon">
-                {{ item.label }}
+                <span class="me-3">
+                 <img [src]="PATH + item.icon">
+                </span>
+                 {{ item.label }}
               </a>
             </li>
           </ul>

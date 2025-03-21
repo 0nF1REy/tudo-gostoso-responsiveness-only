@@ -1,0 +1,11 @@
+li > a {
+    font-weight: bolder;
+}
+
+.line {
+    display: flex;
+    justify-content: center;
+    background-color: #000;
+    width: 60%;
+    height: 1.5px;
+}

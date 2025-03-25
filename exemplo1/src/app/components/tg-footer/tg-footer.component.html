@@ -1,1 +1,27 @@
-<p>tg-footer works!</p>
+<footer>
+    <div>
+        <img src="assets/images/logo-transparente.png" />
+    </div>
+    <div>
+        Um site do grupo
+        <div>
+            <img src="assets/images/webedia.png" />
+        </div>
+    </div>
+    <div>
+        <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
+            <!-- *ngFor utilizado-->
+            <li class="nav-item" *ngFor="let item of ICONS_SOCIAL">
+                <div class="d-flex justify-content-center flex-wrap">
+                    <a
+                     href="#"
+                     class="btn btn-dark m-1 rounded-circle"
+                     *ngFor="let logo of ICONS_SOCIAL"
+                     >
+                     <i [class]="'bi ' + logo"></i>
+                </div>
+
+            </li>
+        </ul>
+    </div>
+</footer>

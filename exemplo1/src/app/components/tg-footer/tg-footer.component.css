@@ -1,3 +1,14 @@
 footer {
     background-color: #e8e8e8;
 }
+
+.webedia {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.webedia img {
+    height: 70px;
+    width: 40%;
+}

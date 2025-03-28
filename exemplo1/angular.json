@@ -91,7 +91,8 @@
               "buildTarget": "exemplo1:build:production"
             },
             "development": {
-              "buildTarget": "exemplo1:build:development"
+              "buildTarget": "exemplo1:build:development",
+              "disableHostCheck": true
             }
           },
           "defaultConfiguration": "development"

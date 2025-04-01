@@ -9,7 +9,7 @@ import { Component } from '@angular/core';
   styleUrl: './tg-footer.component.css',
 })
 export class TgFooterComponent {
-  readonly LOGO_SOCIAL_ITEMS: {}[] = [
+  readonly LOGO_SOCIAL_ITEMS: string[] = [
     'whatsapp',
     'instagram',
     'tiktok',
@@ -17,6 +17,14 @@ export class TgFooterComponent {
     'pinterest',
     'youtube',
     'threads',
-    'twitter-x'
+    'twitter-x',
   ];
+
+  readonly LINK_ITEMS: string[] = [
+    'Quem somos',
+    'Política de privacidade',
+    'Termos de uso',
+    'Anuncie',
+    'Contato'
+  ] 
 }

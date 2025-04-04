@@ -28,6 +28,7 @@ footer {
   justify-content: space-around;
   align-items: center;
   color: #999;
+  padding: 40px;
 }
 
 .webedia > hr {
@@ -71,4 +72,8 @@ footer {
   text-transform: uppercase;
   font-size: 13px;
   margin-inline: 12px;
+}
+
+.logo-social-items {
+  gap: 10px;
 }

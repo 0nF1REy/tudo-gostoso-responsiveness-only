@@ -10,7 +10,7 @@ import { CommonModule } from '@angular/common';
   styleUrls: ['./content.component.css'],
 })
 export class ContentComponent implements AfterViewInit {
-  receitas = [
+  carrosselReceitas = [
     {
       titulo: 'Receitas de páscoa',
       imagem: '../../../../../assets/images/banner-pascoa.jpeg',
@@ -26,10 +26,24 @@ export class ContentComponent implements AfterViewInit {
       imagem: '../../../../../assets/images/banner-pascoa-02.jpg',
       icone: '../../../../../assets/icons/icone-pascoa-02.png',
     },
+  ];
+
+  receitas = [
     {
-      titulo: 'Receitas de páscoa',
-      imagem: '../../../../../assets/images/banner-pascoa.jpeg',
-      icone: '../../../../../assets/icons/icone-pascoa.png',
+      titulo: 'O truque para fazer a parmegiana perfeita: depois que aprendi essa receita, nunca mais fiz de outro jeito',
+      imagem: '../../../../../assets/images/parmegiana.jpg',
+      autor: 'Alan Ryan',
+      avatar: '../../../../../assets/images/alan-ryan.jpg',
+      link: '/receitas/pascoa',
+      data: 'Em 31/03/2025 às 18h37',
+    },
+    {
+      titulo: 'hellmann´s é tudo de bom',
+      imagem: '../../../../../assets/images/banner-hellman.png',
+      autor: 'Carlos Souza',
+      avatar: 'https://i.pravatar.cc/60',
+      link: '/receitas/hellmanns',
+      data: '31/03/2025 às 18h37',
     },
   ];
 

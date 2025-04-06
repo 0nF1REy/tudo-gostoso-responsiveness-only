@@ -7,15 +7,30 @@ import { CommonModule } from '@angular/common';
   standalone: true,
   imports: [CommonModule],
   templateUrl: './content.component.html',
-  styleUrls: ['./content.component.css']
+  styleUrls: ['./content.component.css'],
 })
 export class ContentComponent implements AfterViewInit {
-
   receitas = [
-    { titulo: 'Receita 1', imagem: '../../../../../assets/images/banner.png' },
-    { titulo: 'Receita 2', imagem: '../../../../../assets/images/banner.png' },
-    { titulo: 'Receita 3', imagem: '../../../../../assets/images/banner.png' },
-    { titulo: 'Receita 4', imagem: '../../../../../assets/images/banner.png' },
+    {
+      titulo: 'Receitas de páscoa',
+      imagem: '../../../../../assets/images/banner-pascoa.jpeg',
+      icone: '../../../../../assets/icons/icone-pascoa.png',
+    },
+    {
+      titulo: 'hellmann´s é tudo de bom',
+      imagem: '../../../../../assets/images/banner-hellman.png',
+      icone: '../../../../../assets/icons/icone-hellmann.png',
+    },
+    {
+      titulo: 'Empreenda na páscoa',
+      imagem: '../../../../../assets/images/banner-pascoa-02.jpg',
+      icone: '../../../../../assets/icons/icone-pascoa-02.png',
+    },
+    {
+      titulo: 'Receitas de páscoa',
+      imagem: '../../../../../assets/images/banner-pascoa.jpeg',
+      icone: '../../../../../assets/icons/icone-pascoa.png',
+    },
   ];
 
   ngAfterViewInit(): void {
@@ -26,10 +41,9 @@ export class ContentComponent implements AfterViewInit {
         draggable: true,
         arrows: {
           prev: '.glider-prev',
-          next: '.glider-next'
-        }
+          next: '.glider-next',
+        },
       });
     });
   }
-  
 }

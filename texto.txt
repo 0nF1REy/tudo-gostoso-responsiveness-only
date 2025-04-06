@@ -6,7 +6,7 @@
 |git remote set-url origin https://gitlab.com/alanryan619/2j-ga-bacana |
 |======================================================================|
 |npm i -g -f @angular/cli@18                                           |
-|ng new exemplo1 --skip-tests                                          |                                                          
+|ng new exemplo1 --skip-tests                                          |                                          
 |npm i -f                                                              |
 |ng s -o                                                               |
 |======================================================================|

@@ -31,7 +31,10 @@
     <div class="container">
       <div class="grid section-thematique">
         <div class="is-12">
-          <div *ngFor="let receita of receitas" class="card card-article card-with-author">
+          <div
+            *ngFor="let receita of receitas"
+            class="card card-article card-with-author"
+          >
             <div class="card-wrapper">
               <div class="card-media-wrapper">
                 <img [src]="receita.imagem" [alt]="receita.titulo" />
@@ -42,7 +45,7 @@
                   <ng-template #inicial>{{ receita.autor[0] }}</ng-template>
                 </div>
               </div>
-  
+
               <div class="card-content">
                 <div class="card-date">
                   <i class="material-icons">schedule</i>
@@ -54,6 +57,31 @@
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+  <!-- NOVA SECTION!!! -->
+  <section class="receitas-em-alta">
+    <div *ngFor="let receita of receitasEmAlta" class="recipe-card">
+      <div class="recipe-thumb">
+        <img [src]="receita.imagem" [alt]="receita.titulo" />
+        <div class="play-button">&#9658;</div>
+      </div>
+      <div class="recipe-info">
+        <h3>{{ receita.titulo }}</h3>
+        <div class="likes">
+          <span class="heart material-icons">favorite</span>
+          <div>
+            {{ receita.curtidas | number : "1.0-0" }}
+          </div>
+        </div>
+        <div class="author">
+          <img [src]="receita.avatar" class="author-icon" />
+          <div class="author-texto">
+            <span>Por</span>
+            <p>{{ receita.autor }}</p>
+          </div>
+        </div>        
       </div>
     </div>
   </section>

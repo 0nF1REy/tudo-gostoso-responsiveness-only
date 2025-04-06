@@ -10,6 +10,7 @@ import { CommonModule } from '@angular/common';
   styleUrls: ['./content.component.css'],
 })
 export class ContentComponent implements AfterViewInit {
+  // Carrossel principal
   carrosselReceitas = [
     {
       titulo: 'Receitas de páscoa',
@@ -28,26 +29,53 @@ export class ContentComponent implements AfterViewInit {
     },
   ];
 
+  // Cards de receitas destacadas
   receitas = [
     {
       titulo: 'O truque para fazer a parmegiana perfeita: depois que aprendi essa receita, nunca mais fiz de outro jeito',
       imagem: '../../../../../assets/images/parmegiana.jpg',
-      autor: 'Alan Ryan',
-      avatar: '../../../../../assets/images/alan-ryan.jpg',
+      autor: 'Morgan Lane',
+      avatar: 'https://i.pravatar.cc/296',
       link: '/receitas/pascoa',
       data: 'Em 31/03/2025 às 18h37',
     },
     {
-      titulo: 'hellmann´s é tudo de bom',
-      imagem: '../../../../../assets/images/banner-hellman.png',
-      autor: 'Carlos Souza',
-      avatar: 'https://i.pravatar.cc/60',
+      titulo: 'Essa é a melhor sobremesa com apenas 2 ingredientes para comer doce sem sair da dieta: receita sem adição de açúcar e sem creme de leite',
+      imagem: '../../../../../assets/images/sobremesa.png',
+      autor: 'Jordan Lee',
+      avatar: 'https://i.pravatar.cc/297',
       link: '/receitas/hellmanns',
-      data: '31/03/2025 às 18h37',
+      data: 'Em 31/03/2025 às 17h08',
     },
   ];
 
+  // Receitas em Alta (cards verticais)
+  receitasEmAlta = [
+    {
+      titulo: 'Yakissoba',
+      imagem: '../../../../../assets/images/yakisoba.jpeg',
+      curtidas: 68032,
+      autor: 'Casey Monroe',
+      avatar: 'https://i.pravatar.cc/298',
+    },
+    {
+      titulo: 'Massa para crepe',
+      imagem: '../../../../../assets/images/massa-para-crepe.jpg',
+      curtidas: 38964,
+      autor: 'Riley Quinn',
+      avatar: 'https://i.pravatar.cc/299',
+    },
+    {
+      titulo: 'Macarrão ao forno com bacon e mussarela',
+      imagem: '../../../../../assets/images/macarrao-bacon-mussarela.jpg',
+      curtidas: 59314,
+      autor: 'Avery Brooks',
+      avatar: 'https://i.pravatar.cc/300',
+    }
+  ];  
+
   ngAfterViewInit(): void {
+     // Inicialização do Glider (carrossel)
     setTimeout(() => {
       new Glider(document.querySelector('.glider'), {
         slidesToShow: 3,

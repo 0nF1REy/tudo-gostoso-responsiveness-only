@@ -1,0 +1,18 @@
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  router-outlet {
+    flex: 1;
+    display: block; 
+  }
+  
+  app-tg-footer {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  

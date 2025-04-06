@@ -1,49 +1,119 @@
+.container-view {
+  background-color: #ffffff;
+  padding: 20px;
+}
+
 .glider-container {
   position: relative;
   width: 100%;
   max-width: 960px;
-  margin: auto;
+  margin: 0 auto;
+}
+
+.glider {
+  white-space: nowrap;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.glider > div {
+  display: inline-block;
+  width: 220px;
+  margin: 0 10px;
+  scroll-snap-align: start;
+  vertical-align: top;
+  box-sizing: border-box;
 }
 
 .receita-card {
-  padding: 10px;
   text-align: center;
+  font-family: Arial, sans-serif;
 }
 
-.receita-card img {
+.imagem-container {
+  position: relative;
   width: 100%;
+  overflow: visible;
+  margin-bottom: 40px;
+  }
+  
+  .imagem-principal {
+  width: 90%;
+  height: auto;
   border-radius: 10px;
+  object-fit: cover;
+  padding-right: 10px;
+  }
+
+.titulo-sobre-imagem {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 10px 25px;
+  width: 100%;
+  text-wrap: wrap;
+}
+
+.icone-circular {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  background-color: white;
+  padding: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  border: 2px solid #fff;
+  object-fit: cover;
+  z-index: 2;
+}
+
+h3 {
+  font-size: 1rem;
+  color: #333;
+  font-weight: bold;
+  line-height: 1.2;
 }
 
 .glider-prev,
 .glider-next {
   position: absolute;
-  top: 40%;
+  top: 50%;
   transform: translateY(-50%);
   background-color: orange;
   color: white;
   border: none;
-  padding: 10px;
+  padding: 12px;
   border-radius: 50%;
   font-size: 1.5rem;
   cursor: pointer;
-  z-index: 5;
+  z-index: 10;
 }
 
 .glider-prev {
-  left: -30px;
+  left: -25px;
 }
 
 .glider-next {
-  right: -30px;
+  right: -25px;
+}
+
+.glider::-webkit-scrollbar {
+  display: none;
 }
 
 .glider {
-    white-space: nowrap;
-  }
-  
-  .glider > div {
-    display: inline-block;
-    width: 100%; 
-    box-sizing: border-box;
-  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+

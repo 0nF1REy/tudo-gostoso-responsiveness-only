@@ -13,10 +13,12 @@ footer {
   align-items: center;
   width: 100%;
   height: 10vh;
+  padding-top: 50px;
+  padding-bottom: 40px;
 }
 
 .logo-footer > img {
-  width: 40%;
+  width: 50%;
   object-fit: cover;
   display: flex;
   align-items: center;
@@ -30,7 +32,12 @@ footer {
   justify-content: space-around;
   align-items: center;
   color: #999;
-  padding: 40px;
+  padding-bottom: 30px;
+}
+
+.webedia img {
+  width: 150px;
+  height: 120px;
 }
 
 .webedia > hr {
@@ -80,6 +87,4 @@ footer {
   gap: 10px;
 }
 
-.desc-webedia {
-  padding-bottom: 20px;
-}
+

@@ -49,13 +49,15 @@
   border-radius: 6px;
 }
 
+
+
 .titulo-sobre-imagem {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   color: white;
-  font-size: clamp(0.8rem, 2vw, 1rem);
+  font-size: clamp(0.9rem, 2vw, 1.5rem);
   font-weight: 800;
   text-transform: uppercase;
   text-align: center;
@@ -63,6 +65,7 @@
   text-wrap: wrap;
   padding: 8px 12px;
   word-break: break-word;
+  font-family: "bold-bold", sans-serif;
 }
 
 .icone-circular {
@@ -386,6 +389,7 @@ h3 {
   padding: 10px 22px 7px;
   transition: background-color 0.2s ease-in-out;
   text-decoration: none;
+  font-family: "bold-bold", sans-serif;
 }
 
 .button-with-separator {
@@ -402,23 +406,23 @@ h3 {
 /* == SECTION: ÚLTIMAS NOTÍCIAS ======================== */
 
 .ultimas-noticias {
-  padding: 20px;
   background-color: #fff;
   max-width: 700px;
   margin: 0 auto;
+  margin-top: 40px;
 }
 
 .noticias-header {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 40px;
 }
 
 .noticias-header h2 {
   font-size: 1.6rem;
-  font-weight: 800;
   text-transform: uppercase;
   color: #ff6a28;
   letter-spacing: 1px;
+  font-family: "black-black", sans-serif;
 }
 
 .noticia-lista {
@@ -495,6 +499,7 @@ h3 {
 .noticia-rodape {
   text-align: center;
   margin-top: 20px;
+  font-family: "bold-bold", sans-serif;
 }
 
 .noticia-botao {

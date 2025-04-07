@@ -1,6 +1,34 @@
+/* ========= RESET UNIVERSAL ========= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 html,
 body {
   height: 100%;
   margin: 0;
   overflow-y: auto;
+}
+
+/* == FONTES =============================================================== */
+@font-face {
+  font-family: "black-black";
+  src: url("../public/assets/fonts/black-black.woff2") format("opentype");
+}
+@font-face {
+  font-family: "bold-bold";
+  src: url("../public/assets/fonts/bold-bold.woff2") format("opentype");
+}
+@font-face {
+  font-family: "regular-regular";
+  src: url("../public/assets/fonts/regular-regular.woff2") format("opentype");
+}
+
+@font-face {
+  font-family: "gamelia";
+  src: url("../public/assets/fonts/gamelia.otf") format("opentype");
 }

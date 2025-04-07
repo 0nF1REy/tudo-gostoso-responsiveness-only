@@ -18,7 +18,8 @@
       <button class="glider-next">»</button>
     </div>
   </section>
-  <!-- NOVA SECTION!!! -->
+
+  <!-- SECTION: ASIDE CONTAINER -->
   <section>
     <aside class="section-aside container">
       Bem-vindo ao TudoGostoso: o maior site de receitas da América Latina com
@@ -26,7 +27,8 @@
       rápidas para o seu dia a dia.
     </aside>
   </section>
-  <!-- NOVA SECTION!!! -->
+
+  <!-- SECTION: RECEITAS EM DESTAQUE -->
   <section>
     <div class="container">
       <div class="grid section-thematique">
@@ -60,7 +62,7 @@
       </div>
     </div>
   </section>
-  <!-- NOVA SECTION!!! -->
+  <!-- SECTION: RECEITAS EM ALTA -->
   <section class="receitas-em-alta">
     <div *ngFor="let receita of receitasEmAlta" class="recipe-card">
       <div class="recipe-thumb">
@@ -81,8 +83,42 @@
             <span>Por</span>
             <p>{{ receita.autor }}</p>
           </div>
-        </div>        
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- SECTION: BUTTON -->
+  <section>
+    <div class="button-with-separator">
+      <a class="button" href="#" role="button"> Mais receitas </a>
+    </div>
+  </section>
+
+  <!-- SECTION: ÚLTIMAS NOTÍCIAS -->
+  <section class="ultimas-noticias">
+    <header class="noticias-header">
+      <h2>Últimas notícias</h2>
+    </header>
+
+    <div class="noticia-lista">
+      <div class="noticia-item" *ngFor="let noticia of ultimasNoticias">
+        <div class="noticia-thumb">
+          <img [src]="noticia.imagem" [alt]="noticia.titulo" />
+        </div>
+        <div class="noticia-conteudo">
+          <span class="noticia-data">
+            <i class="material-icons">schedule</i> Em
+            {{ noticia.data | date : "dd/MM/yyyy" }}
+          </span>
+          <h3 class="noticia-titulo">{{ noticia.titulo }}</h3>
+          <p class="noticia-descricao">{{ noticia.descricao }}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="noticia-rodape">
+      <a href="#" class="noticia-botao" role="button">Mais notícias</a>
     </div>
   </section>
 </main>

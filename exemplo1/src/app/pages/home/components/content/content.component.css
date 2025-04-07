@@ -77,7 +77,6 @@
   height: 40px;
   border-radius: 100%;
   background-color: white;
-  padding: 4px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
   border: 2px solid #fff;
   object-fit: cover;
@@ -96,10 +95,10 @@ h3 {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background-color: #ff6f00;
+  background-color: #ff6a28;
   color: white;
   border: none;
-  padding: 12px;
+  padding: 4px;
   border-radius: 100%;
   font-size: 1.5rem;
   cursor: pointer;
@@ -110,7 +109,7 @@ h3 {
 
 .glider-prev:hover,
 .glider-next:hover {
-  background-color: #e65c00;
+  background-color: #ff8d5b;
 }
 
 .glider-prev {
@@ -500,6 +499,7 @@ h3 {
   text-align: center;
   margin-top: 20px;
   font-family: "bold-bold", sans-serif;
+  margin-bottom: 80px;
 }
 
 .noticia-botao {

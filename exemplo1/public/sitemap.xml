@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset 
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Página inicial -->
+  <url>
+    <loc>http://localhost:4200/</loc>
+    <lastmod>2025-04-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Página de contato -->
+  <url>
+    <loc>http://localhost:4200/contato</loc>
+    <lastmod>2025-02-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.0</priority>
+  </url>
+
+  <!-- Página de receitas principais -->
+  <url>
+    <loc>http://localhost:4200/receitas</loc>
+    <lastmod>2025-02-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.0</priority>
+  </url>
+
+  <!-- Exemplo de receita individual -->
+  <url>
+    <loc>http://localhost:4200/receitas/macarrao-com-bacon</loc>
+    <lastmod>2025-02-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.0</priority>
+  </url>
+
+</urlset>

@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /login/
+Disallow: /api/
+Disallow: /assets/
+Disallow: /private/
+Allow: /
+
+Sitemap: http://localhost:4200/sitemap.xml

@@ -11,11 +11,7 @@
       <div class="glider">
         <div *ngFor="let receita of carrosselReceitas" class="receita-card">
           <div class="imagem-container">
-            <img
-              [src]="receita.imagem"
-              [alt]="receita.titulo"
-              class="imagem-principal"
-            />
+            <img [src]="receita.imagem" [alt]="receita.titulo" class="imagem-principal" />
             <h3 class="titulo-sobre-imagem">{{ receita.titulo }}</h3>
             <img [src]="receita.icone" alt="ícone" class="icone-circular" />
           </div>
@@ -24,6 +20,17 @@
       <button class="glider-next">
         <i class="material-icons">chevron_right</i>
       </button>
+    </div>
+  </section>
+
+  <!-- ================ -->
+  <!-- SECTION: ANÚNCIO -->
+  <!-- ================ -->
+  <section>
+    <div *ngFor="let anuncio of anuncioBacana" class="ads-pholder ad-filled main-container-ad">
+      <div class="container ads">
+        <img [src]="anuncio.imagem" [alt]="anuncio.alt" class="image-ad" />
+      </div>
     </div>
   </section>
 
@@ -45,10 +52,7 @@
     <div class="container">
       <div class="grid section-thematique">
         <div class="is-12">
-          <div
-            *ngFor="let receita of receitas"
-            class="card card-article card-with-author"
-          >
+          <div *ngFor="let receita of receitas" class="card card-article card-with-author">
             <div class="card-wrapper">
               <div class="card-media-wrapper">
                 <img [src]="receita.imagem" [alt]="receita.titulo" />

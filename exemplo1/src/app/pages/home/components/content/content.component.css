@@ -49,8 +49,6 @@
   border-radius: 6px;
 }
 
-
-
 .titulo-sobre-imagem {
   position: absolute;
   top: 50%;
@@ -128,6 +126,47 @@ h3 {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* == SECTION: ANÚNCIO ======================== */
+.main-container-ad {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
+}
+
+.image-ad {
+  height: 50px;
+  width: 320px;
+}
+
+.ads.container {
+  background-color: transparent;
+}
+
+.u-block {
+  display: block !important;
+}
+
+.ads-pholder {
+  background-color: #e8e8e8;
+  background-image: url(../../../../../../public/assets/images/logo-tdg-ads-placeholder.svg);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 30%;
+  color: #666;
+  display: flex;
+  font-size: 1rem;
+  justify-content: center;
+  line-height: 1rem;
+  margin: 0 auto;
+}
+
+.ad-filled {
+  background-image: none !important;
+}
+
+/* == SECTION: ASIDE CONTAINER ======================== */
 
 .section-aside {
   font-size: 0.7rem;

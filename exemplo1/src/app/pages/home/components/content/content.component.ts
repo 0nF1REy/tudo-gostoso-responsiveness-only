@@ -10,7 +10,10 @@ import { CommonModule } from '@angular/common';
   styleUrls: ['./content.component.css'],
 })
 export class ContentComponent implements AfterViewInit {
+
+  // ===================
   // Carrossel principal
+  // ===================
   carrosselReceitas = [
     {
       titulo: 'Receitas de páscoa',
@@ -64,7 +67,19 @@ export class ContentComponent implements AfterViewInit {
     },
   ];
 
+  // =======
+  // Anúncio
+  // =======
+  anuncioBacana = [
+    {
+      imagem: '../../../../../assets/images/banner-anuncio.png',
+      alt: 'Banner de anúncio',
+    },
+  ];
+
+  // ============================
   // Cards de receitas destacadas
+  // ============================
   receitas = [
     {
       titulo:
@@ -86,7 +101,9 @@ export class ContentComponent implements AfterViewInit {
     },
   ];
 
+  // ==================================
   // Receitas em Alta (cards verticais)
+  // ==================================
   receitasEmAlta = [
     {
       titulo: 'Yakissoba',
@@ -111,7 +128,9 @@ export class ContentComponent implements AfterViewInit {
     },
   ];
 
+  // ================
   // Últimas notícias
+  // ================
   ultimasNoticias = [
     {
       titulo:

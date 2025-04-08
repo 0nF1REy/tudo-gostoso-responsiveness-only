@@ -1,14 +1,70 @@
 {
   "name": "exemplo1",
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Aplicação Angular para um site de receitas, com layout responsivo, navegação fluida, componentes reutilizáveis e integração com Bootstrap, Bootstrap Icons e Glider.js. Foco em experiência do usuário.",
+  "author": {
+    "name": "Alan Ryan da Silva Domingues",
+    "email": "alanryan619@gmail.com",
+    "url": "https://github.com/0nF1REy"
+  },
+  "contributors": [
+    {
+      "name": "Alan Ryan da Silva Domingues",
+      "email": "alanryan619@gmail.com",
+      "url": "https://github.com/0nF1REy"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/alanryan619/2j-ga-pw2-2025-receitas-alan.git"
+  },
+  "bugs": {
+    "url": "https://gitlab.com/alanryan619/2j-ga-pw2-2025-receitas-alan/-/issues"
+  },
+  "homepage": "https://gitlab.com/alanryan619/2j-ga-pw2-2025-receitas-alan",
+  "keywords": [
+    "angular",
+    "receitas",
+    "site de receitas",
+    "culinária",
+    "frontend",
+    "typescript",
+    "SPA",
+    "bootstrap",
+    "bootstrap icons",
+    "glider.js",
+    "layout responsivo",
+    "UI"
+  ],
+  "type": "module",
+  "files": [
+    "dist/",
+    "src/",
+    "angular.json",
+    "package.json",
+    "README.md"
+  ],
+  "readme": "README.md",
+  "preinstall": "node -e \"const [n,m]=process.versions.node.split('.').map(Number); if(n<20) throw new Error('Node 20+ é necessário');\"",
+  "prepare": "echo 'Preparando ambiente...'",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "lint": "ng lint",
+    "format": "prettier --write \"src/**/*.{ts,html,css,scss}\"",
+    "analyze": "ng build --stats-json && webpack-bundle-analyzer dist/browser/stats.json",
+    "preview": "ng build && npx http-server ./dist/exemplo1 -p 4200",
+    "prepare": "husky"
   },
   "private": true,
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
   "dependencies": {
     "@angular/animations": "^18.2.0",
     "@angular/common": "^18.2.0",
@@ -30,12 +86,16 @@
     "@angular/cli": "^18.2.14",
     "@angular/compiler-cli": "^18.2.0",
     "@types/jasmine": "~5.1.0",
+    "husky": "^9.1.7",
     "jasmine-core": "~5.2.0",
     "karma": "~6.4.0",
     "karma-chrome-launcher": "~3.2.0",
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
-    "typescript": "~5.5.2"
+    "lint-staged": "^15.5.0",
+    "prettier": "^3.5.3",
+    "typescript": "~5.5.2",
+    "webpack-bundle-analyzer": "^4.10.2"
   }
 }

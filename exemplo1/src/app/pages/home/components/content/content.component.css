@@ -1,5 +1,4 @@
 .page-homepage {
-  background-color: #ffffff;
   color: #3c3c3c;
   font: 400 15px/20px Poppins, Arial, sans-serif;
 }
@@ -7,33 +6,25 @@
 .glider-container {
   position: relative;
   width: 100%;
-  max-width: 960px;
   margin: 0 auto;
+  padding-bottom: 40px;
+  padding-top: 15px;
 }
 
 .glider {
-  white-space: nowrap;
+  display: flex;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch;
+  transition: transform 400ms cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
-.glider > div {
-  display: inline-block;
-  width: 220px;
-  margin: 0 10px;
-  scroll-snap-align: start;
-  vertical-align: top;
-  box-sizing: border-box;
+.receita-card {
+  min-width: 103.333px;
 }
 
 .receita-card {
   text-align: center;
-  font-family: Arial, sans-serif;
-}
-
-.receita-card:hover {
-  transform: scale(1.03);
 }
 
 .imagem-container {
@@ -70,8 +61,8 @@
   bottom: -28px;
   left: 50%;
   transform: translateX(-50%);
-  width: 40px;
-  height: 40px;
+  width: 45px;
+  height: 45px;
   border-radius: 100%;
   background-color: white;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
@@ -90,7 +81,7 @@ h3 {
 .glider-prev,
 .glider-next {
   position: absolute;
-  top: 50%;
+  top: 35%;
   transform: translateY(-50%);
   background-color: #ff6a28;
   color: white;
@@ -110,11 +101,11 @@ h3 {
 }
 
 .glider-prev {
-  left: -25px;
+  left: -1px;
 }
 
 .glider-next {
-  right: -25px;
+  right: -1px;
 }
 
 .glider::-webkit-scrollbar {
@@ -127,21 +118,21 @@ h3 {
 }
 
 /* == SECTION: ANÚNCIO ======================== */
+.ad-main {
+  padding-bottom: 40px;
+}
+
 .main-container-ad {
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 20px;
-  width: 100vh;
-
 }
 
-.ads.container {
-  background-color: transparent;
-}
-
-.u-block {
-  display: block !important;
+.main-container-ad img {
+ width: 376.667px;
+ height: auto;
+ 
 }
 
 .ads-pholder {
@@ -158,62 +149,37 @@ h3 {
   margin: 0 auto;
 }
 
-.ad-filled {
-  background-image: none !important;
-}
-
 /* == SECTION: ASIDE CONTAINER ======================== */
 
 .section-aside {
-  font-size: 0.7rem;
+  padding-bottom: 20px;
+}
+
+.aside-aside {
   font-weight: 400;
+  font-size: .7rem;
 }
 
-.container {
-  background-color: #fff;
-  margin: 0 auto;
-}
-
-.page-homepage .section-aside {
+.page-homepage .aside-aside {
   line-height: 1rem;
   padding: 10px 15px;
   position: relative;
   text-align: center;
 }
 
-/* SECTION: RECEITAS EM ALTA */
-.grid {
-  display: grid;
-  grid-gap: 1rem;
-  grid-template-columns: repeat(12, 1fr);
-}
-
-.grid .is-12 {
-  grid-column: auto/span 12;
-}
-
-.section-thematique {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  padding: 2rem 0;
-  justify-content: center;
-}
+/* SECTION: RECEITAS EM DESTAQUE */
 
 .card-wrapper {
   display: flex;
   flex-direction: column;
   align-items: center;
   position: relative;
-  width: 100%;
-  max-width: 350px;
   margin: auto;
   overflow: hidden;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 .card-media-wrapper {
-  width: 100vw;
+  width: 100%;  
   display: table;
   padding-inline: 10px;
 }
@@ -288,13 +254,6 @@ h3 {
 .card-author {
   font-size: 0.85rem;
   color: #444;
-}
-
-.card-article,
-.card-recipe {
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
 }
 
 /* SECTION: RECEITAS EM ALTA */

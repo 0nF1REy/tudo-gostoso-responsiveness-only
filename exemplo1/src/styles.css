@@ -5,6 +5,15 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  border: 0;
+}
+
+/* ========= BASE HTML E BODY ========= */
+html {
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 html,
@@ -14,7 +23,7 @@ body {
   overflow-y: auto;
 }
 
-/* == FONTES =============================================================== */
+/* ========= TIPOGRAFIA E FONTS ========= */
 @font-face {
   font-family: "black-black";
   src: url("../public/assets/fonts/black-black.woff2") format("opentype");

@@ -1,6 +1,9 @@
 .page-homepage {
   color: #3c3c3c;
-  font: 400 15px/20px Poppins, Arial, sans-serif;
+  font:
+    400 15px/20px Poppins,
+    Arial,
+    sans-serif;
 }
 
 .glider-container {
@@ -53,7 +56,7 @@
   text-wrap: wrap;
   padding: 8px 12px;
   word-break: break-word;
-  font-family: "bold-bold", sans-serif;
+  font-family: 'bold-bold', sans-serif;
 }
 
 .icone-circular {
@@ -130,9 +133,8 @@ h3 {
 }
 
 .main-container-ad img {
- width: 376.667px;
- height: auto;
- 
+  width: 376.667px;
+  height: auto;
 }
 
 .ads-pholder {
@@ -157,7 +159,7 @@ h3 {
 
 .aside-aside {
   font-weight: 400;
-  font-size: .7rem;
+  font-size: 0.7rem;
 }
 
 .page-homepage .aside-aside {
@@ -179,9 +181,13 @@ h3 {
 }
 
 .card-media-wrapper {
-  width: 100%;  
+  width: 100%;
   display: table;
   padding-inline: 10px;
+}
+
+.card-with-author {
+  padding: 5px;
 }
 
 .card-with-author .card-author-media {
@@ -248,7 +254,8 @@ h3 {
 
 .card-title {
   font-size: 1.1rem;
-  font-weight: 700;
+  font-weight: bolder;
+  padding-bottom: 6px;
 }
 
 .card-author {
@@ -257,21 +264,13 @@ h3 {
 }
 
 /* SECTION: RECEITAS EM ALTA */
-
-.receitas-em-alta {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
 .recipe-card {
   display: flex;
   gap: 12px;
   align-items: flex-start;
   border-radius: 8px;
   background-color: #fff;
-  padding: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px;
   align-items: stretch;
 }
 
@@ -295,21 +294,24 @@ h3 {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  font-size: 20px;
+  font-size: 30px;
   color: white;
-  background-color: rgba(0, 0, 0, 0.6);
+  background-color: rgba(0, 0, 0, 0.486);
   border-radius: 50%;
-  width: 30px;
-  height: 30px;
+  width: 40px;
+  height: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 20px;
+  border: solid 2px #fff;
 }
 
 .recipe-info {
   flex: 1;
   display: flex;
   flex-direction: column;
+  margin-left: 10px;
 }
 
 .recipe-info h3 {
@@ -382,7 +384,7 @@ h3 {
   padding: 10px 22px 7px;
   transition: background-color 0.2s ease-in-out;
   text-decoration: none;
-  font-family: "bold-bold", sans-serif;
+  font-family: 'bold-bold', sans-serif;
 }
 
 .button-with-separator {
@@ -399,9 +401,6 @@ h3 {
 /* == SECTION: ÚLTIMAS NOTÍCIAS ======================== */
 
 .ultimas-noticias {
-  background-color: #fff;
-  max-width: 700px;
-  margin: 0 auto;
   margin-top: 40px;
 }
 
@@ -415,13 +414,13 @@ h3 {
   text-transform: uppercase;
   color: #ff6a28;
   letter-spacing: 1px;
-  font-family: "black-black", sans-serif;
+  font-family: 'black-black', sans-serif;
 }
 
 .noticia-lista {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  padding: 15px;
 }
 
 .noticia-item {
@@ -433,8 +432,8 @@ h3 {
 
 .noticia-thumb {
   flex-shrink: 0;
+  height: 130px;
   width: 120px;
-  height: 70px;
   overflow: hidden;
   border-radius: 8px;
 }
@@ -443,6 +442,7 @@ h3 {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  padding-bottom: 40px;
 }
 
 .noticia-conteudo {
@@ -489,27 +489,13 @@ h3 {
   overflow: hidden;
 }
 
-.noticia-rodape {
-  text-align: center;
-  margin-top: 20px;
-  font-family: "bold-bold", sans-serif;
-  margin-bottom: 80px;
-}
-
-.noticia-botao {
-  background-color: #ff6a28;
-  color: white;
-  padding: 8px 16px;
-  text-decoration: none;
-  border-radius: 20px;
-  font-weight: bold;
-  font-size: 14px;
-  transition: background-color 0.3s ease;
-}
-
 img {
   border: 0;
   height: auto;
   vertical-align: middle;
   width: auto;
+}
+
+.padding-bottom {
+  padding-bottom: 40px;
 }

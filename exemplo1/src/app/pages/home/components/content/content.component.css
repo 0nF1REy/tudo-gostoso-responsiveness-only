@@ -1,7 +1,6 @@
 .page-homepage {
   background-color: #ffffff;
   color: #3c3c3c;
-  padding: 20px;
   font: 400 15px/20px Poppins, Arial, sans-serif;
 }
 
@@ -130,14 +129,11 @@ h3 {
 /* == SECTION: ANÚNCIO ======================== */
 .main-container-ad {
   display: flex;
+  justify-content: center;
   align-items: center;
   padding: 20px;
-  width: 100%;
-}
+  width: 100vh;
 
-.image-ad {
-  height: 50px;
-  width: 320px;
 }
 
 .ads.container {

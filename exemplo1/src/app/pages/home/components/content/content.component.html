@@ -73,7 +73,7 @@
   <!-- ========================= -->
   <!-- SECTION: RECEITAS EM ALTA -->
   <!-- ========================= -->
-  <section class="receitas-em-alta">
+  <section>
     <div *ngFor="let receita of receitasEmAlta" class="recipe-card">
       <div class="recipe-thumb">
         <img [src]="receita.imagem" [alt]="receita.titulo" />
@@ -118,7 +118,7 @@
     <div class="noticia-lista">
       <div class="noticia-item" *ngFor="let noticia of ultimasNoticias">
         <div class="noticia-thumb">
-          <img [src]="noticia.imagem" [alt]="noticia.titulo" />
+          <img [src]="noticia.imagem" [alt]="noticia.titulo" loading="lazy" />
         </div>
         <div class="noticia-conteudo">
           <span class="noticia-data">
@@ -130,9 +130,8 @@
         </div>
       </div>
     </div>
-
-    <div class="noticia-rodape">
-      <a href="#" class="noticia-botao" role="button">Mais notícias</a>
+    <div class="button-with-separator padding-bottom">
+      <a class="button" href="#" role="button">Mais notícias</a>
     </div>
   </section>
 </main>

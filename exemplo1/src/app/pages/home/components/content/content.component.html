@@ -26,22 +26,19 @@
   <!-- ================ -->
   <!-- SECTION: ANÚNCIO -->
   <!-- ================ -->
-  <section>
-    <div *ngFor="let anuncio of anuncioBacana" class="ads-pholder ad-filled main-container-ad">
-      <div class="container ads">
-        <img [src]="anuncio.imagem" [alt]="anuncio.alt" class="image-ad" />
-      </div>
+  <section class="ad-main">
+    <div *ngFor="let anuncio of anuncioBacana" class="ads-pholder main-container-ad">
+      <img [src]="anuncio.imagem" [alt]="anuncio.alt" />
     </div>
   </section>
 
   <!-- ======================== -->
   <!-- SECTION: ASIDE CONTAINER -->
   <!-- ======================== -->
-  <section>
-    <aside class="section-aside container">
-      Bem-vindo ao TudoGostoso: o maior site de receitas da América Latina com
-      mais de 200.000 receitas! Aqui você encontra diversas receitas fáceis e
-      rápidas para o seu dia a dia.
+  <section class="section-aside">
+    <aside class="aside-aside">
+      Bem-vindo ao TudoGostoso: o maior site de receitas da América Latina com mais de 200.000
+      receitas! Aqui você encontra diversas receitas fáceis e rápidas para o seu dia a dia.
     </aside>
   </section>
 
@@ -49,31 +46,25 @@
   <!-- SECTION: RECEITAS EM DESTAQUE -->
   <!-- ============================= -->
   <section>
-    <div class="container">
-      <div class="grid section-thematique">
-        <div class="is-12">
-          <div *ngFor="let receita of receitas" class="card card-article card-with-author">
-            <div class="card-wrapper">
-              <div class="card-media-wrapper">
-                <img [src]="receita.imagem" [alt]="receita.titulo" />
-                <div class="card-author-media">
-                  <ng-container *ngIf="receita.avatar; else inicial">
-                    <img [src]="receita.avatar" [alt]="receita.autor" />
-                  </ng-container>
-                  <ng-template #inicial>{{ receita.autor[0] }}</ng-template>
-                </div>
-              </div>
-
-              <div class="card-content">
-                <div class="card-date">
-                  <i class="material-icons">schedule</i>
-                  <span>{{ receita.data }}</span>
-                </div>
-                <p class="card-title">{{ receita.titulo }}</p>
-                <span class="card-author">Por {{ receita.autor }}</span>
-              </div>
-            </div>
+    <div *ngFor="let receita of receitas" class="card-with-author">
+      <div class="card-wrapper">
+        <div class="card-media-wrapper">
+          <img [src]="receita.imagem" [alt]="receita.titulo" />
+          <div class="card-author-media">
+            <ng-container *ngIf="receita.avatar; else inicial">
+              <img [src]="receita.avatar" [alt]="receita.autor" />
+            </ng-container>
+            <ng-template #inicial>{{ receita.autor[0] }}</ng-template>
           </div>
+        </div>
+
+        <div class="card-content">
+          <div class="card-date">
+            <i class="material-icons">schedule</i>
+            <span>{{ receita.data }}</span>
+          </div>
+          <p class="card-title">{{ receita.titulo }}</p>
+          <span class="card-author">Por {{ receita.autor }}</span>
         </div>
       </div>
     </div>
@@ -93,7 +84,7 @@
         <div class="likes">
           <span class="heart material-icons">favorite</span>
           <div>
-            {{ receita.curtidas | number : "1.0-0" }}
+            {{ receita.curtidas | number: '1.0-0' }}
           </div>
         </div>
         <div class="author">
@@ -132,7 +123,7 @@
         <div class="noticia-conteudo">
           <span class="noticia-data">
             <i class="material-icons">schedule</i> Em
-            {{ noticia.data | date : "dd/MM/yyyy" }}
+            {{ noticia.data | date: 'dd/MM/yyyy' }}
           </span>
           <h3 class="noticia-titulo">{{ noticia.titulo }}</h3>
           <p class="noticia-descricao">{{ noticia.descricao }}</p>

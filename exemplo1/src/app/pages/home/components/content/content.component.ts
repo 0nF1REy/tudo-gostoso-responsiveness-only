@@ -10,7 +10,6 @@ import { CommonModule } from '@angular/common';
   styleUrls: ['./content.component.css'],
 })
 export class ContentComponent implements AfterViewInit {
-
   // ===================
   // Carrossel principal
   // ===================
@@ -159,16 +158,13 @@ export class ContentComponent implements AfterViewInit {
     {
       titulo:
         'Esses são os melhores truques de jardineiros para evitar a queda prematura das folhas em suas plantas',
-      descricao:
-        'A queda prematura das folhas pode ser evitada com uma série de cuidados.',
+      descricao: 'A queda prematura das folhas pode ser evitada com uma série de cuidados.',
       imagem: '../../../../../assets/images/noticia-04.jpg',
       data: new Date(2025, 3, 6),
     },
     {
-      titulo:
-        'Pouca gente sabe, mas esse hábito comum te faz comer mais fast-food, segundo estudo',
-      descricao:
-        'Estudo aborda como a falta de tempo afeta a qualidade da nossa alimentação.',
+      titulo: 'Pouca gente sabe, mas esse hábito comum te faz comer mais fast-food, segundo estudo',
+      descricao: 'Estudo aborda como a falta de tempo afeta a qualidade da nossa alimentação.',
       imagem: '../../../../../assets/images/noticia-05.jpg',
       data: new Date(2025, 3, 6),
     },

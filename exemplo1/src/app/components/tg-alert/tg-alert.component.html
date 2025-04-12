@@ -1,0 +1,10 @@
+<div *ngIf="notificacaoAtiva" class="alerta-topo">
+  <div class="alerta-conteudo">
+    <img [src]="notificacaoAlerta[0].imagem" [alt]="notificacaoAlerta[0].alt" class="alerta-logo" />
+    <p class="alerta-texto">Receba as melhores receitas e dicas de cozinha do TudoGostoso!</p>
+    <div class="alerta-botoes">
+      <button class="botao-primario" (click)="fecharNotificacao(true)">Eba, quero!</button>
+      <button class="botao-secundario" (click)="fecharNotificacao(false)">Não, obrigado.</button>
+    </div>
+  </div>
+</div>

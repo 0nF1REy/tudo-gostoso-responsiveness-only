@@ -2,7 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 @Component({
-  selector: 'app-tg-cookie-consent',
+  selector: 'tg-cookie-consent',
   standalone: true,
   imports: [CommonModule],
   templateUrl: './tg-cookie-consent.component.html',

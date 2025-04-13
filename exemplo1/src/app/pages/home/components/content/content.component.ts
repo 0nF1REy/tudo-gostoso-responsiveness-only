@@ -1,6 +1,8 @@
-import { Component, AfterViewInit } from '@angular/core';
+import { Component, AfterViewInit, OnDestroy } from '@angular/core';
 import Glider from 'glider-js';
 import { CommonModule } from '@angular/common';
+import { fromEvent, Subject } from 'rxjs';
+import { takeUntil } from 'rxjs/operators';
 
 @Component({
   selector: 'app-content',
@@ -9,7 +11,8 @@ import { CommonModule } from '@angular/common';
   templateUrl: './content.component.html',
   styleUrls: ['./content.component.css'],
 })
-export class ContentComponent implements AfterViewInit {
+export class ContentComponent implements AfterViewInit, OnDestroy {
+  private destroy$ = new Subject<void>();
   // ===================
   // Carrossel principal
   // ===================
@@ -171,7 +174,6 @@ export class ContentComponent implements AfterViewInit {
   ];
 
   ngAfterViewInit(): void {
-    // Inicialização do Glider (carrossel)
     setTimeout(() => {
       new Glider(document.querySelector('.glider'), {
         slidesToShow: 3,
@@ -183,5 +185,22 @@ export class ContentComponent implements AfterViewInit {
         },
       });
     });
+
+    const closeBtn = document.getElementById('closePulse');
+    const pulseAd = document.getElementById('pulseAd');
+
+    if (closeBtn && pulseAd) {
+      fromEvent(closeBtn, 'click')
+        .pipe(takeUntil(this.destroy$))
+        .subscribe((event) => {
+          event.preventDefault();
+          pulseAd.style.display = 'none';
+        });
+    }
+  }
+
+  ngOnDestroy(): void {
+    this.destroy$.next();
+    this.destroy$.complete();
   }
 }

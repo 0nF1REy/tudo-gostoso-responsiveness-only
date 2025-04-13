@@ -1,59 +1,63 @@
 <nav class="navbar bg-body-tertiary sticky-top">
-    <div class="container-fluid ps-2 pe-3">
-        <button class="navbar-toggler border-0 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+  <div class="container-fluid ps-2 pe-3">
+    <button
+      class="navbar-toggler border-0 d-lg-none"
+      type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasNavbar"
+      aria-controls="offcanvasNavbar"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <button class="btn btn-light shadow rounded-circle" type="button">
+      <i class="bi bi-search"></i>
+    </button>
+    <a class="navbar-brand w-50" href="#">
+      <img src="assets/images/logo-transparente.png" class="img-fluid" />
+    </a>
+    <button class="btn btn-light shadow rounded-circle" type="button">
+      <i class="bi bi-person-fill"></i>
+    </button>
+    <div
+      class="offcanvas offcanvas-start"
+      tabindex="-1"
+      id="offcanvasNavbar"
+      aria-labelledby="offcanvasNavbarLabel"
+    >
+      <div class="offcanvas-header">
         <button
-         class="btn btn-light shadow rounded-circle"
-         type="button"
-         >
-          <i class="bi bi-search"></i>
-        </button>
-      <a class="navbar-brand w-50" href="#">
-        <img src="assets/images/logo-transparente.png" 
-        class="img-fluid"
-        />
-      </a>
-      <button
-        class="btn btn-light shadow rounded-circle"
-        type="button"
-      >
-       <i class="bi bi-person-fill"></i>
-     </button>
-      <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-        <div class="offcanvas-header">
-          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
+          <li class="nav-item" *ngFor="let item of MENU_ITEMS_TOP">
+            <a class="nav-link" href="#">
+              <span class="me-3">
+                <img [src]="PATH + item.icon" />
+              </span>
+              {{ item.label }}
+            </a>
+          </li>
+        </ul>
+        <div>
+          <div class="line"></div>
         </div>
-        <div class="offcanvas-body">
-          <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
-            <!-- *ngFor percorre MENU_ITEMS_TOP e gera dinamicamente os itens do menu! -->
-            <li 
-              class="nav-item"
-              *ngFor="let item of MENU_ITEMS_TOP"
-             >
-              <a class="nav-link" href="#">
-                <span class="me-3">
-                  <img [src]="PATH + item.icon">
-                </span>
-                 {{ item.label }}
-              </a>
-            </li>
-          </ul>
-          <div>
-            <div class="line"></div>
-          </div>
-          <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
-            <li *ngFor="let item of MENU_ITEMS_SUB" 
-             class="nav-item">
-              <a class="nav-link" href="#">
-                <span class="me-3">
-                 <img [src]="PATH + item.icon">
-                </span>
-                 {{ item.label }}
-              </a>
-            </li>
-          </ul>
-        </div>
+        <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
+          <li *ngFor="let item of MENU_ITEMS_SUB" class="nav-item">
+            <a class="nav-link" href="#">
+              <span class="me-3">
+                <img [src]="PATH + item.icon" />
+              </span>
+              {{ item.label }}
+            </a>
+          </li>
+        </ul>
       </div>
     </div>
+  </div>
 </nav>

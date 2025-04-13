@@ -1,5 +1,5 @@
 footer {
-  display: table; 
+  display: table;
   width: 100%;
   height: 320px;
   background-color: #e8e8e8;
@@ -86,5 +86,3 @@ footer {
 .logo-social-items {
   gap: 10px;
 }
-
-

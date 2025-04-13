@@ -45,6 +45,7 @@
   height: 60px;
   width: 60px;
   flex-basis: 60px;
+  flex-shrink: 0;
 }
 
 .alerta-texto {

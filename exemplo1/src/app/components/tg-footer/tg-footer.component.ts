@@ -25,6 +25,11 @@ export class TgFooterComponent {
     'Política de privacidade',
     'Termos de uso',
     'Anuncie',
-    'Contato'
-  ] 
+    'Contato',
+  ];
+
+  readonly LINK_MOBILE = [
+    { label: 'Baixar para iOS', icon: 'assets/icons/apple-logo.png' },
+    { label: 'Baixar para Android', icon: 'assets/icons/android-logo.png' },
+  ];
 }

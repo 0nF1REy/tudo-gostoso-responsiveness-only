@@ -10,23 +10,26 @@
       <img src="assets/images/webedia.png" />
     </div>
   </div>
-  <div
-    class="d-flex p-0 m-0 justify-content-center flex-wrap logo-social-items"
-  >
-    <a
-      href="#"
-      class="btn btn-dark rounded-circle"
-      *ngFor="let logo of LOGO_SOCIAL_ITEMS"
-    >
+  <div class="d-flex p-0 m-0 justify-content-center flex-wrap logo-social-items">
+    <a href="#" class="btn btn-dark rounded-circle" *ngFor="let logo of LOGO_SOCIAL_ITEMS">
       <i [class]="'bi bi-' + logo"></i>
     </a>
   </div>
   <div class="texto">
     <span>Aplicações</span>
     <p>
-      TudoGostoso oferece gratuitamente uma das mais ricas aplicações de
-      receitas de cozinha em celulares e tablets
+      TudoGostoso oferece gratuitamente uma das mais ricas aplicações de receitas de cozinha em
+      celulares e tablets
     </p>
+  </div>
+  <div class="links-mobile">
+    <ul class="link-lista justify-content-center">
+      <li *ngFor="let link of LINK_MOBILE" class="link-item">
+        <a href="#">
+          <img [src]="link.icon" [alt]="link.label" class="link-icon" />
+        </a>
+      </li>
+    </ul>
   </div>
   <div class="links">
     <ul>

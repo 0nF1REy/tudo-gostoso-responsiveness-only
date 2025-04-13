@@ -1,0 +1,36 @@
+.cookie-banner {
+  background-color: #d8d8d8;
+  bottom: 0;
+  color: #5f738e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  line-height: 1rem;
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.cookie-banner-close {
+  background-color: #5f738e;
+  color: #fff;
+  border: none;
+  padding: 8px 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.cookie-banner-text {
+  margin-right: 20px;
+}
+
+.cookie-banner-text a {
+  display: contents;
+  color: #3c3c3c;
+  text-decoration: underline;
+}

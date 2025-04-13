@@ -1,0 +1,60 @@
+#pulseAd {
+  display: block;
+  z-index: 9999;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.6));
+  position: fixed;
+  bottom: 150px;
+  left: 20px;
+  animation-name: fadeInUp;
+  animation-duration: 2s;
+  animation-fill-mode: both;
+}
+
+#pulseClick {
+  width: 330px;
+  height: 138px;
+  position: absolute;
+}
+
+#iframePulse {
+  width: 330px;
+  height: 138px;
+  max-width: 100%;
+}
+
+#iframePulse img {
+  display: block;
+  margin: 0;
+}
+
+#closePulse {
+  position: absolute;
+  top: -14px;
+  right: -20px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  background-image: url(../../../../public/assets/icons/red-close-button-transparent.png);
+  background-size: 30px 30px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#pulseClick a,
+#closePulse a {
+  color: #3c3c3c;
+  outline: 0;
+  text-decoration: none;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}

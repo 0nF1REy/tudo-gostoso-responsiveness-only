@@ -1,8 +1,6 @@
-import { Component, AfterViewInit, OnDestroy } from '@angular/core';
+import { Component, AfterViewInit } from '@angular/core';
 import Glider from 'glider-js';
 import { CommonModule } from '@angular/common';
-import { fromEvent, Subject } from 'rxjs';
-import { takeUntil } from 'rxjs/operators';
 
 @Component({
   selector: 'app-content',
@@ -11,8 +9,21 @@ import { takeUntil } from 'rxjs/operators';
   templateUrl: './content.component.html',
   styleUrls: ['./content.component.css'],
 })
-export class ContentComponent implements AfterViewInit, OnDestroy {
-  private destroy$ = new Subject<void>();
+export class ContentComponent implements AfterViewInit {
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      new Glider(document.querySelector('.glider'), {
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        draggable: true,
+        arrows: {
+          prev: '.glider-prev',
+          next: '.glider-next',
+        },
+      });
+    });
+  }
+
   // ===================
   // Carrossel principal
   // ===================
@@ -172,35 +183,4 @@ export class ContentComponent implements AfterViewInit, OnDestroy {
       data: new Date(2025, 3, 6),
     },
   ];
-
-  ngAfterViewInit(): void {
-    setTimeout(() => {
-      new Glider(document.querySelector('.glider'), {
-        slidesToShow: 3,
-        slidesToScroll: 1,
-        draggable: true,
-        arrows: {
-          prev: '.glider-prev',
-          next: '.glider-next',
-        },
-      });
-    });
-
-    const closeBtn = document.getElementById('closePulse');
-    const pulseAd = document.getElementById('pulseAd');
-
-    if (closeBtn && pulseAd) {
-      fromEvent(closeBtn, 'click')
-        .pipe(takeUntil(this.destroy$))
-        .subscribe((event) => {
-          event.preventDefault();
-          pulseAd.style.display = 'none';
-        });
-    }
-  }
-
-  ngOnDestroy(): void {
-    this.destroy$.next();
-    this.destroy$.complete();
-  }
 }

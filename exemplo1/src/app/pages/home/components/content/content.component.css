@@ -90,9 +90,9 @@ h3 {
   background-color: #ff6a28;
   color: white;
   border: none;
-  padding: 4px;
+  padding: 10px;
   border-radius: 100%;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   cursor: pointer;
   z-index: 10;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);

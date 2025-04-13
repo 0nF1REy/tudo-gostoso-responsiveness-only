@@ -1,11 +1,12 @@
 import { Component, AfterViewInit } from '@angular/core';
 import Glider from 'glider-js';
 import { CommonModule } from '@angular/common';
+import { IconsModule } from '../../../../icons.module';
 
 @Component({
   selector: 'app-content',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, IconsModule],
   templateUrl: './content.component.html',
   styleUrls: ['./content.component.css'],
 })

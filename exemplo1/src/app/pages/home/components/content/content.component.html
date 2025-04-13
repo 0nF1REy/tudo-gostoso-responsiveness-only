@@ -6,7 +6,7 @@
   <section>
     <div class="glider-container">
       <button class="glider-prev">
-        <i class="material-icons">chevron_left</i>
+        <fa-icon [icon]="'chevron-left'"></fa-icon>
       </button>
       <div class="glider">
         <div *ngFor="let receita of carrosselReceitas" class="receita-card">
@@ -18,7 +18,7 @@
         </div>
       </div>
       <button class="glider-next">
-        <i class="material-icons">chevron_right</i>
+        <fa-icon [icon]="'chevron-right'"></fa-icon>
       </button>
     </div>
   </section>

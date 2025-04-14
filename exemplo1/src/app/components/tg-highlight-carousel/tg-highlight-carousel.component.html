@@ -1,0 +1,19 @@
+<section>
+  <div class="glider-container">
+    <button class="glider-prev">
+      <fa-icon [icon]="'chevron-left'"></fa-icon>
+    </button>
+    <div class="glider">
+      <div *ngFor="let receita of carrosselReceitas" class="receita-card">
+        <div class="imagem-container">
+          <img [src]="receita.imagem" [alt]="receita.titulo" class="imagem-principal" />
+          <h3 class="titulo-sobre-imagem">{{ receita.titulo }}</h3>
+          <img [src]="receita.icone" alt="ícone" class="icone-circular" />
+        </div>
+      </div>
+    </div>
+    <button class="glider-next">
+      <fa-icon [icon]="'chevron-right'"></fa-icon>
+    </button>
+  </div>
+</section>

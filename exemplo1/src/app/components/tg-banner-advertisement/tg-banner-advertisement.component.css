@@ -1,0 +1,29 @@
+.ad-main {
+  padding-bottom: 40px;
+}
+
+.main-container-ad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.main-container-ad img {
+  width: 376.667px;
+  height: auto;
+}
+
+.ads-pholder {
+  background-color: #e8e8e8;
+  background-image: url(../../../../public/assets/images/logo-tdg-ads-placeholder.svg);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 30%;
+  color: #666;
+  display: flex;
+  font-size: 1rem;
+  justify-content: center;
+  line-height: 1rem;
+  margin: 0 auto;
+}

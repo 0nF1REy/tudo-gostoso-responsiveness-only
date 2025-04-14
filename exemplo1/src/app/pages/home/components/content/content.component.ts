@@ -3,25 +3,22 @@ import { CommonModule } from '@angular/common';
 import { IconsModule } from '../../../../icons.module';
 import { TgHighlightCarouselComponent } from '../../../../../app/components/tg-highlight-carousel/tg-highlight-carousel.component';
 import { TgFeaturedRecipesComponent } from '../../../../../app/components/tg-featured-recipes/tg-featured-recipes.component';
+import { TgBannerAdvertisementComponent } from '../../../../../app/components/tg-banner-advertisement/tg-banner-advertisement.component';
 
 @Component({
   selector: 'app-content',
   standalone: true,
-  imports: [CommonModule, IconsModule, TgHighlightCarouselComponent, TgFeaturedRecipesComponent],
+  imports: [
+    CommonModule,
+    IconsModule,
+    TgHighlightCarouselComponent,
+    TgFeaturedRecipesComponent,
+    TgBannerAdvertisementComponent,
+  ],
   templateUrl: './content.component.html',
   styleUrls: ['./content.component.css'],
 })
 export class ContentComponent {
-  // =======
-  // Anúncio
-  // =======
-  anuncioBacana = [
-    {
-      imagem: '../../../../../assets/images/banner-anuncio.png',
-      alt: 'Banner de anúncio',
-    },
-  ];
-
   // ==================================
   // Receitas em Alta (cards verticais)
   // ==================================

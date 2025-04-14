@@ -3,14 +3,8 @@
   <!-- Carrossel de receitas -->
   <tg-highlight-carousel />
 
-  <!-- ================ -->
-  <!-- SECTION: ANÚNCIO -->
-  <!-- ================ -->
-  <section class="ad-main">
-    <div *ngFor="let anuncio of anuncioBacana" class="ads-pholder main-container-ad">
-      <img [src]="anuncio.imagem" [alt]="anuncio.alt" />
-    </div>
-  </section>
+  <!-- Anúncio -->
+  <tg-banner-advertisement />
 
   <!-- Aside container -->
   <section class="section-aside">
@@ -24,7 +18,7 @@
   <tg-featured-recipes />
 
   <!-- ========================= -->
-  <!-- SECTION: RECEITAS EM ALTA -->
+  <!-- RECEITAS EM ALTA -->
   <!-- ========================= -->
   <section>
     <div *ngFor="let receita of receitasEmAlta" class="recipe-card">

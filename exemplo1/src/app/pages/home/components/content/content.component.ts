@@ -4,6 +4,7 @@ import { IconsModule } from '../../../../icons.module';
 import { TgHighlightCarouselComponent } from '../../../../../app/components/tg-highlight-carousel/tg-highlight-carousel.component';
 import { TgFeaturedRecipesComponent } from '../../../../../app/components/tg-featured-recipes/tg-featured-recipes.component';
 import { TgBannerAdvertisementComponent } from '../../../../../app/components/tg-banner-advertisement/tg-banner-advertisement.component';
+import { TgTrendingRecipesComponent } from '../../../../../app/components/tg-trending-recipes/tg-trending-recipes.component';
 
 @Component({
   selector: 'app-content',
@@ -14,38 +15,12 @@ import { TgBannerAdvertisementComponent } from '../../../../../app/components/tg
     TgHighlightCarouselComponent,
     TgFeaturedRecipesComponent,
     TgBannerAdvertisementComponent,
+    TgTrendingRecipesComponent,
   ],
   templateUrl: './content.component.html',
   styleUrls: ['./content.component.css'],
 })
 export class ContentComponent {
-  // ==================================
-  // Receitas em Alta (cards verticais)
-  // ==================================
-  receitasEmAlta = [
-    {
-      titulo: 'Yakissoba',
-      imagem: '../../../../../assets/images/yakisoba.jpeg',
-      curtidas: 68032,
-      autor: 'Casey Monroe',
-      avatar: 'https://i.pravatar.cc/298',
-    },
-    {
-      titulo: 'Massa para crepe',
-      imagem: '../../../../../assets/images/massa-para-crepe.jpg',
-      curtidas: 38964,
-      autor: 'Riley Quinn',
-      avatar: 'https://i.pravatar.cc/299',
-    },
-    {
-      titulo: 'Macarrão ao forno com bacon e mussarela',
-      imagem: '../../../../../assets/images/macarrao-bacon-mussarela.jpg',
-      curtidas: 59314,
-      autor: 'Avery Brooks',
-      avatar: 'https://i.pravatar.cc/300',
-    },
-  ];
-
   // ================
   // Últimas notícias
   // ================

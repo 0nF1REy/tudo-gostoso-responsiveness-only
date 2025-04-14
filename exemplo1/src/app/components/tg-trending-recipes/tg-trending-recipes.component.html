@@ -1,0 +1,24 @@
+<section>
+  <div *ngFor="let receita of receitasEmAlta" class="recipe-card">
+    <div class="recipe-thumb">
+      <img [src]="receita.imagem" [alt]="receita.titulo" />
+      <div class="play-button">&#9658;</div>
+    </div>
+    <div class="recipe-info">
+      <h3>{{ receita.titulo }}</h3>
+      <div class="likes">
+        <span class="heart material-icons">favorite</span>
+        <div>
+          {{ receita.curtidas | number: '1.0-0' }}
+        </div>
+      </div>
+      <div class="author">
+        <img [src]="receita.avatar" class="author-icon" />
+        <div class="author-texto">
+          <span>Por</span>
+          <p>{{ receita.autor }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

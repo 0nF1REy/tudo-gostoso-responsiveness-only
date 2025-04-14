@@ -8,7 +8,7 @@
   border: 0;
 }
 
-/* ========= BASE HTML E BODY ========= */
+/* ========= HTML E BODY ========= */
 html {
   scroll-behavior: smooth;
   text-size-adjust: 100%;
@@ -23,21 +23,43 @@ body {
   overflow-y: auto;
 }
 
+/* ========= CLASSES ========= */
+.button {
+  background-color: #ff6a28;
+  border: 0;
+  border-radius: 25px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font-weight: 700;
+  padding: 10px 22px 7px;
+  transition: background-color 0.2s ease-in-out;
+  text-decoration: none;
+  font-family: 'bold-bold', sans-serif;
+}
+
+.button-with-separator {
+  display: flex;
+  position: relative;
+  text-align: center;
+  justify-content: center;
+}
+
 /* ========= TIPOGRAFIA E FONTS ========= */
 @font-face {
-  font-family: "black-black";
-  src: url("../public/assets/fonts/black-black.woff2") format("opentype");
+  font-family: 'black-black';
+  src: url('../public/assets/fonts/black-black.woff2') format('opentype');
 }
 @font-face {
-  font-family: "bold-bold";
-  src: url("../public/assets/fonts/bold-bold.woff2") format("opentype");
+  font-family: 'bold-bold';
+  src: url('../public/assets/fonts/bold-bold.woff2') format('opentype');
 }
 @font-face {
-  font-family: "regular-regular";
-  src: url("../public/assets/fonts/regular-regular.woff2") format("opentype");
+  font-family: 'regular-regular';
+  src: url('../public/assets/fonts/regular-regular.woff2') format('opentype');
 }
 
 @font-face {
-  font-family: "gamelia";
-  src: url("../public/assets/fonts/gamelia.otf") format("opentype");
+  font-family: 'gamelia';
+  src: url('../public/assets/fonts/gamelia.otf') format('opentype');
 }

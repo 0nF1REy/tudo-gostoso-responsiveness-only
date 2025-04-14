@@ -1,8 +1,6 @@
 <!-- ===== MAIN ===== -->
 <main class="page-homepage" role="document">
-  <!-- ========================= -->
-  <!-- SECTION: GLIDER CONTAINER -->
-  <!-- ========================= -->
+  <!-- Carrossel de receitas -->
   <tg-highlight-carousel />
 
   <!-- ================ -->
@@ -14,9 +12,7 @@
     </div>
   </section>
 
-  <!-- ======================== -->
-  <!-- SECTION: ASIDE CONTAINER -->
-  <!-- ======================== -->
+  <!-- Aside container -->
   <section class="section-aside">
     <aside class="aside-aside">
       Bem-vindo ao TudoGostoso: o maior site de receitas da América Latina com mais de 200.000
@@ -24,33 +20,8 @@
     </aside>
   </section>
 
-  <!-- ============================= -->
-  <!-- SECTION: RECEITAS EM DESTAQUE -->
-  <!-- ============================= -->
-  <section>
-    <div *ngFor="let receita of receitas" class="card-with-author">
-      <div class="card-wrapper">
-        <div class="card-media-wrapper">
-          <img [src]="receita.imagem" [alt]="receita.titulo" />
-          <div class="card-author-media">
-            <ng-container *ngIf="receita.avatar; else inicial">
-              <img [src]="receita.avatar" [alt]="receita.autor" />
-            </ng-container>
-            <ng-template #inicial>{{ receita.autor[0] }}</ng-template>
-          </div>
-        </div>
-
-        <div class="card-content">
-          <div class="card-date">
-            <i class="material-icons">schedule</i>
-            <span>{{ receita.data }}</span>
-          </div>
-          <p class="card-title">{{ receita.titulo }}</p>
-          <span class="card-author">Por {{ receita.autor }}</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- Receitas em destaques -->
+  <tg-featured-recipes />
 
   <!-- ========================= -->
   <!-- SECTION: RECEITAS EM ALTA -->

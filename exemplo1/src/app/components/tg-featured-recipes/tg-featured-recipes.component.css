@@ -1,0 +1,91 @@
+.card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin: auto;
+  overflow: hidden;
+}
+
+.card-media-wrapper {
+  width: 100%;
+  display: table;
+  padding-inline: 10px;
+}
+
+.card-with-author {
+  padding: 5px;
+}
+
+.card-with-author .card-author-media {
+  display: inline-block;
+  margin-top: -50px;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.card-media-wrapper img {
+  width: 100%;
+  display: block;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card-author-media {
+  position: absolute;
+  bottom: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #ffc107;
+  border: solid 2px #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: white;
+  overflow: hidden;
+  z-index: 2;
+  box-shadow: 0 5px 5px 0 rgba(0, 0, 0, 0.15);
+}
+
+.card-author-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 100%;
+}
+
+.card-content {
+  text-align: center;
+  padding: 3rem 1rem 1rem;
+}
+
+.card-date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  color: #888;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-date i.material-icons {
+  font-size: 1rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: bolder;
+  padding-bottom: 6px;
+}
+
+.card-author {
+  font-size: 0.85rem;
+  color: #444;
+}

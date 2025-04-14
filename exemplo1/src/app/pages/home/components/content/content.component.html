@@ -1,4 +1,3 @@
-<!-- ===== MAIN ===== -->
 <main class="page-homepage" role="document">
   <!-- Carrossel de receitas -->
   <tg-highlight-carousel />
@@ -27,31 +26,6 @@
     </div>
   </section>
 
-  <!-- ========================= -->
-  <!-- SECTION: ÚLTIMAS NOTÍCIAS -->
-  <!-- ========================= -->
-  <section class="ultimas-noticias">
-    <header class="noticias-header">
-      <h2>Últimas notícias</h2>
-    </header>
-
-    <div class="noticia-lista">
-      <div class="noticia-item" *ngFor="let noticia of ultimasNoticias">
-        <div class="noticia-thumb">
-          <img [src]="noticia.imagem" [alt]="noticia.titulo" loading="lazy" />
-        </div>
-        <div class="noticia-conteudo">
-          <span class="noticia-data">
-            <i class="material-icons">schedule</i> Em
-            {{ noticia.data | date: 'dd/MM/yyyy' }}
-          </span>
-          <h3 class="noticia-titulo">{{ noticia.titulo }}</h3>
-          <p class="noticia-descricao">{{ noticia.descricao }}</p>
-        </div>
-      </div>
-    </div>
-    <div class="button-with-separator padding-bottom">
-      <a class="button" href="#" role="button">Mais notícias</a>
-    </div>
-  </section>
+  <!-- Últimas notícias -->
+  <tg-latest-news />
 </main>

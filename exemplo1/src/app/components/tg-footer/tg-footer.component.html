@@ -22,11 +22,11 @@
       celulares e tablets
     </p>
   </div>
-  <div class="links-mobile">
+  <div>
     <ul class="link-lista justify-content-center">
-      <li *ngFor="let link of LINK_MOBILE" class="link-item">
+      <li class="link-item" *ngFor="let link of LINK_MOBILE">
         <a href="#">
-          <img [src]="link.icon" [alt]="link.label" class="link-icon" />
+          <i class="link-icon" [class]="'bi bi-' + link"></i>
         </a>
       </li>
     </ul>

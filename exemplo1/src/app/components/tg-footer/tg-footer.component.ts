@@ -28,8 +28,8 @@ export class TgFooterComponent {
     'Contato',
   ];
 
-  readonly LINK_MOBILE = [
-    { label: 'Baixar para iOS', icon: 'assets/icons/apple-logo.png' },
-    { label: 'Baixar para Android', icon: 'assets/icons/android-logo.png' },
+  readonly LINK_MOBILE: string[] = [
+    'apple',
+    'android2',
   ];
 }

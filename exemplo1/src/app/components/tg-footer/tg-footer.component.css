@@ -18,7 +18,7 @@ footer {
   padding-bottom: 40px;
 }
 
-.logo-footer > img {
+.logo-footer>img {
   width: 50%;
   object-fit: cover;
   display: flex;
@@ -41,7 +41,7 @@ footer {
   height: 120px;
 }
 
-.webedia > hr {
+.webedia>hr {
   width: 25%;
   color: #000000;
 }
@@ -52,13 +52,13 @@ footer {
   padding-top: 45px;
 }
 
-.texto > span {
+.texto>span {
   font-weight: 700;
   color: #3c3c3c;
   text-transform: uppercase;
 }
 
-.texto > p {
+.texto>p {
   color: #707070;
   line-height: 1rem;
   margin: 15px 0;
@@ -67,11 +67,11 @@ footer {
 
 .links {
   width: 100%;
-  margin-top: 5vh;
+  margin-top: 3vh;
   padding-bottom: 2vh;
 }
 
-.links > ul {
+.links>ul {
   list-style-type: none;
   display: flex;
   flex-flow: row wrap;
@@ -80,7 +80,7 @@ footer {
   padding: 0;
 }
 
-.links > ul > li > a {
+.links>ul>li>a {
   text-decoration: none;
   color: #333;
   text-transform: uppercase;
@@ -95,7 +95,7 @@ footer {
 .link-lista {
   display: flex;
   flex-direction: row;
-  gap: 45px; 
+  gap: 45px;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -107,6 +107,6 @@ footer {
 }
 
 .link-icon {
-  width: 40px;
-  height: 40px;
+  font-size: 45px;
+  color: #3c3c3c;
 }

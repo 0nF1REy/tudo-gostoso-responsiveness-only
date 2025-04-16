@@ -12,29 +12,30 @@ export class TgHeaderTopComponent {
   readonly PATH: string = 'assets/icons/';
 
   readonly MENU_ITEMS_TOP: { icon: string; label: string }[] = [
-    { icon: 'coconut.png', label: 'RECEITAS DE VERÃO' },
-    { icon: 'brasil.png', label: 'BRASIL EM FESTA' },
-    { icon: 'pascoa.png', label: 'EMPREENDA NA PÁSCOA' },
-    { icon: 'breads.png', label: 'VAI DAR PÃO' },
-    { icon: 'tempero.png', label: 'VAMOS TEMPERAR?' },
-    { icon: 'churrasco.png', label: 'CHURRASCO' },
-    { icon: 'air-fryer.png', label: 'RECEITAS NA AIR FRYER' },
+    { icon: 'coconut.png', label: 'Receitas de verão' },
+    { icon: 'brasil.png', label: 'Brasil em festa' },
+    { icon: 'pascoa.png', label: 'Empreenda na páscoa' },
+    { icon: 'breads.png', label: 'Vai dar pão' },
+    { icon: 'tempero.png', label: 'Vamos temperar?' },
+    { icon: 'churrasco.png', label: 'Churrasco' },
+    { icon: 'air-fryer.png', label: 'Receitas na air fryer' },
   ];
 
-  readonly MENU_ITEMS_SUB: { icon: string; label: string }[] = [
-    { icon: 'canais-especiais.png', label: 'CANAIS ESPECIAIS' },
-    { icon: 'noticias.png', label: 'NOTÍCIAS' },
-    { icon: 'bolos-tortas.png', label: 'BOLOS E TORTAS' },
-    { icon: 'carne.png', label: 'CARNES' },
-    { icon: 'aves.png', label: 'AVES' },
-    { icon: 'peixes.png', label: 'PEIXES E FRUTOS DO MAR' },
-    { icon: 'saladas-molhos.png', label: 'SALADAS E MOLHOS' },
-    { icon: 'sopas.png', label: 'SOPAS' },
-    { icon: 'massas.png', label: 'MASSAS' },
-    { icon: 'bebidas.png', label: 'BEBIDAS' },
-    { icon: 'doces-sobremesas.png', label: 'DOCES E SOBREMESAS' },
-    { icon: 'lanches.png', label: 'LANCHES' },
-    { icon: 'alimentacao-saudavel.png', label: 'ALIMENTAÇÃO SAUDÁVEL' },
-    { icon: 'todas-receitas.png', label: 'TODAS AS RECEITAS' },
+  readonly MENU_ITEMS_SUB: { id: string; icon: string; label: string }[] = [
+    { id: 'almoco-pascoa', icon: 'almoco-pascoa.jpg', label: 'Almoço de páscoa' },
+    { id: 'canais-especiais', icon: 'canais-especiais.png', label: 'Canais especiais' },
+    { id: 'noticias', icon: 'noticias.png', label: 'Notícias' },
+    { id: 'bolos-tortas', icon: 'bolos-tortas.png', label: 'Bolos e tortas' },
+    { id: 'carne', icon: 'carne.png', label: 'Carnes' },
+    { id: 'aves', icon: 'aves.png', label: 'Aves' },
+    { id: 'peixes', icon: 'peixes.png', label: 'Peixes e frutos do mar' },
+    { id: 'saladas-molhos', icon: 'saladas-molhos.png', label: 'Saladas e molhos' },
+    { id: 'sopas', icon: 'sopas.png', label: 'Sopas' },
+    { id: 'massas', icon: 'massas.png', label: 'Massas' },
+    { id: 'bebidas', icon: 'bebidas.png', label: 'Bebidas' },
+    { id: 'doces-sobremesas', icon: 'doces-sobremesas.png', label: 'Doces e sobremesas' },
+    { id: 'lanches', icon: 'lanches.png', label: 'Lanches' },
+    { id: 'alimentacao-saudavel', icon: 'alimentacao-saudavel.png', label: 'Alimentação saudável' },
+    { id: 'todas-receitas', icon: 'todas-receitas.png', label: 'Todas as receitas' },
   ];
 }

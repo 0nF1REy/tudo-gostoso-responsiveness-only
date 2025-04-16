@@ -20,7 +20,7 @@
       <i class="bi bi-person-fill"></i>
     </button>
     <div
-      class="offcanvas offcanvas-start"
+      class="offcanvas offcanvas-start w-100 vh-100"
       tabindex="-1"
       id="offcanvasNavbar"
       aria-labelledby="offcanvasNavbarLabel"
@@ -28,15 +28,15 @@
       <div class="offcanvas-header">
         <button
           type="button"
-          class="btn-close"
+          class="btn-close header-nav-close"
           data-bs-dismiss="offcanvas"
           aria-label="Close"
         ></button>
       </div>
       <div class="offcanvas-body">
-        <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
+        <ul class="navbar-nav justify-content-end flex-grow-1 ps-5 espacamento">
           <li class="nav-item" *ngFor="let item of MENU_ITEMS_TOP">
-            <a class="nav-link" href="#">
+            <a class="nav-link text-uppercase basico" href="#">
               <span class="me-3">
                 <img [src]="PATH + item.icon" />
               </span>
@@ -47,9 +47,13 @@
         <div>
           <div class="line"></div>
         </div>
-        <ul class="navbar-nav justify-content-end flex-grow-1 ps-5">
+        <ul class="navbar-nav justify-content-end flex-grow-1 ps-5 espacamento">
           <li *ngFor="let item of MENU_ITEMS_SUB" class="nav-item">
-            <a class="nav-link" href="#">
+            <a
+              class="nav-link text-uppercase basico"
+              [ngClass]="{ destaque: item.id === 'almoco-pascoa' }"
+              href="#"
+            >
               <span class="me-3">
                 <img [src]="PATH + item.icon" />
               </span>
